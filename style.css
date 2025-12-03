@@ -1,0 +1,67 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    line-height: 1.6;
+    background-color: aquamarine;
+}
+
+.content-box {
+    background: rgb(255, 255, 0);
+}
+
+.padding-box {
+    background: rgb(0, 255, 0);
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    text-decoration: solid rgb(0, 37, 0);
+    padding: 20px 60px 20px 60px;
+    margin: 0px 10px;
+}
+
+.border-box {
+    background: rgb(0, 191, 255);
+    font-size: large;
+    font-family: monospace;
+    font-style: italic;
+    text-decoration: solid;
+    color: rgb(4, 10, 4);
+    padding: 2px 5px 2px 5px;
+    border: 4px solid rgb(0, 0, 255);
+    border-radius: 10%;
+    margin: 0px 10px;
+}
+
+.margin-box {
+    background: rgb(0, 0, 255);
+    font-size: large;
+    font-family: system-ui, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-style: italic;
+    text-decoration: solid;
+    color: rgb(238, 218, 37);
+    padding: 2px 5px 2px 5px;
+    border: 6px dashed rgb(102, 6, 102);
+    margin: 30px 10px 30px 10px;
+}
+
+.full-box {
+    background: rgb(255, 167, 89);
+    font-size: large;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    text-decoration: solid;
+    color: rgb(0, 7, 37);
+    padding: 30px 70px 30px 70px;
+    border: 5px dashed rgb(255, 0, 119);
+    margin: 30px 10px 30px 10px;
+}
+
+.content-box,
+.padding-box,
+.border-box,
+.margin-box,
+.full-box {
+    width: 250px;
+    min-height: 60px;
+    margin-bottom: 30px;
+}
